@@ -264,6 +264,73 @@
   </div>
 </section>
 
+
+<!-- ================= SHIPPING STATES =================
+     Source: "Shipping States List" Google Sheet, column B "Ship commercial?" = Yes.
+     To add or remove a state, edit this list only. The map, count and lookup read from it. -->
+<section id="shipping">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">Where We Ship</span>
+      <h2 class="section-title">States we ship to</h2>
+      <p class="section-copy" style="margin-top:20px">
+        TAM Pharmacy currently ships to the <span id="shipCount">27</span> states
+        and Washington, D.C. shown in gold.
+      </p>
+    </div>
+
+    <div class="ship-shell fade-up">
+      <div class="ship-map-col">
+        <div class="ship-map-scroll"><div class="ship-tiles" id="shipTiles" aria-hidden="true"></div></div>
+        <div class="ship-legend">
+          <span><i class="ship-sw is-on"></i>We ship here</span>
+          <span><i class="ship-sw"></i>Not currently available</span>
+        </div>
+      </div>
+      <aside class="ship-lookup">
+        <h3>Check a state</h3>
+        <label class="ship-label" for="shipPick">State</label>
+        <select id="shipPick"><option value="">Select a state</option></select>
+        <div class="ship-answer" id="shipAnswer" aria-live="polite">Choose a state to see if we ship there.</div>
+      </aside>
+    </div>
+
+    <div class="ship-list-wrap fade-up">
+      <h3>All states we ship to</h3>
+      <ul class="ship-list" id="shipList">
+          <li data-state="AK">Alaska</li>
+          <li data-state="AZ">Arizona</li>
+          <li data-state="CO">Colorado</li>
+          <li data-state="CT">Connecticut</li>
+          <li data-state="FL">Florida</li>
+          <li data-state="GA">Georgia</li>
+          <li data-state="HI">Hawaii</li>
+          <li data-state="ID">Idaho</li>
+          <li data-state="IA">Iowa</li>
+          <li data-state="ME">Maine</li>
+          <li data-state="MN">Minnesota</li>
+          <li data-state="MO">Missouri</li>
+          <li data-state="MT">Montana</li>
+          <li data-state="NE">Nebraska</li>
+          <li data-state="NH">New Hampshire</li>
+          <li data-state="NJ">New Jersey</li>
+          <li data-state="NY">New York</li>
+          <li data-state="ND">North Dakota</li>
+          <li data-state="OH">Ohio</li>
+          <li data-state="PA">Pennsylvania</li>
+          <li data-state="RI">Rhode Island</li>
+          <li data-state="SD">South Dakota</li>
+          <li data-state="TN">Tennessee</li>
+          <li data-state="UT">Utah</li>
+          <li data-state="DC">Washington, D.C.</li>
+          <li data-state="WV">West Virginia</li>
+          <li data-state="WI">Wisconsin</li>
+          <li data-state="WY">Wyoming</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <!-- ================= FOOTER ================= -->
@@ -282,6 +349,7 @@
         <li><a href="#process">How It Works</a></li>
         <li><a href="#standards">Standards</a></li>
         <li><a href="patient-education/subcutaneous-injection-guide.html">Patient Education</a></li>
+        <li><a href="#shipping">Where We Ship</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -315,5 +383,6 @@
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script src="assets/site.js"></script>
+<script src="assets/ship-states.js"></script>
 </body>
 </html>
