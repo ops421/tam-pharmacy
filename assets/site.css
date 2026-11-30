@@ -666,7 +666,7 @@ footer { padding: 56px 0 56px; border-top: 1px solid rgba(201,160,74,0.10); }
 }
 .ship-list li::before { content: ''; width: 7px; height: 7px; transform: rotate(45deg); background: var(--gold); flex-shrink: 0; }
 .ship-list li.is-hl { color: var(--gold-bright); }
-.ship-note { margin-top: 24px; max-width: 62ch; color: var(--muted); font-size: 0.94rem; line-height: 1.7; }
+.ship-note { margin-top: 28px; text-align: center; color: var(--muted); font-size: 0.9rem; line-height: 1.7; text-wrap: balance; }
 
 @media (max-width: 980px) {
   .ship-shell { grid-template-columns: minmax(0, 1fr); padding: 32px 22px; gap: 36px; }
