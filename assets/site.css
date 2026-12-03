@@ -482,6 +482,10 @@ footer { padding: 56px 0 56px; border-top: 1px solid rgba(201,160,74,0.10); }
   display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;
   color: rgba(245,241,232,0.52); font-size: 0.88rem;
 }
+.footer-row { align-items: center; }
+.footer-row-end { display: inline-flex; align-items: center; gap: 20px; }
+.legitscript-seal { display: block; flex-shrink: 0; line-height: 0; }
+.legitscript-seal img { width: 73px; height: 79px; max-width: none; }
 .footer-disclaimer {
   /* Box stays container-width so its left edge lines up with the footer
      columns; line length is capped with padding instead of max-width, which
