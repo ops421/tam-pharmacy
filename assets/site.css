@@ -697,3 +697,17 @@ footer { padding: 56px 0 56px; border-top: 1px solid rgba(201,160,74,0.10); }
 .provider-form-section { padding: 0 0 120px; }
 .provider-form { max-width: 720px; margin: 0 auto; }
 .provider-form iframe { display: block; min-height: 560px; }
+
+/* ---------- provider thank you ---------- */
+.provider-hero h1 { text-wrap: balance; }
+.thanks-intro { max-width: 720px; margin: 0 auto 28px; text-align: center; }
+.thanks-lead { color: var(--body); font-size: clamp(1rem, 1.5vw, 1.12rem); line-height: 1.8; }
+.thanks-calendar iframe { min-height: 640px; }
+.thanks-call { margin-top: 56px; text-align: center; }
+.thanks-call p { color: var(--muted); margin-bottom: 16px; }
+.thanks-tagline {
+  margin: 88px auto 0; max-width: 20ch; text-align: center; text-wrap: balance;
+  font-family: 'Cormorant Garamond', serif; font-weight: 600;
+  font-size: clamp(2rem, 4.5vw, 3.4rem); letter-spacing: -0.03em; line-height: 1.05;
+  color: var(--gold-bright);
+}
