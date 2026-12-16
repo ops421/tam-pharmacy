@@ -711,3 +711,25 @@ footer { padding: 56px 0 56px; border-top: 1px solid rgba(201,160,74,0.10); }
   font-size: clamp(2rem, 4.5vw, 3.4rem); letter-spacing: -0.03em; line-height: 1.05;
   color: var(--gold-bright);
 }
+
+/* ---------- email unsubscribe ---------- */
+.unsub-note { margin: 14px auto 0; max-width: 52ch; color: var(--muted); font-size: 0.98rem; line-height: 1.7; }
+.unsub-card {
+  max-width: 560px; margin: 0 auto; padding: 32px 28px; text-align: center;
+  border: 1px solid var(--line); border-radius: var(--radius); background: var(--panel);
+}
+.unsub-card h2 {
+  font-family: 'Cormorant Garamond', serif; font-weight: 600;
+  font-size: clamp(1.6rem, 3vw, 2.1rem); letter-spacing: -0.02em; line-height: 1.1;
+}
+.unsub-card p { margin-top: 10px; color: var(--body); }
+.unsub-contact {
+  margin-top: 18px; display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 14px;
+  color: var(--muted);
+}
+.unsub-contact a { color: var(--gold-bright); text-decoration: underline; text-underline-offset: 3px; }
+.unsub-back { margin-top: 48px; text-align: center; }
+@media (max-width: 520px) {
+  .unsub-contact { flex-direction: column; align-items: center; }
+  .unsub-contact span { display: none; }
+}
